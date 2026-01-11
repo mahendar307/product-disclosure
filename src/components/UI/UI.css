@@ -1,0 +1,54 @@
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.badge--draft {
+  background: #f3f4f6;
+  color: var(--color-status-draft);
+}
+
+.badge--submitted {
+  background: #e5e7eb;
+  color: var(--color-status-submitted);
+}
+
+.badge--published {
+  background: #d1d5db;
+  color: var(--color-status-published);
+}
+
+/* Skeleton */
+.skeleton-row {
+  opacity: 0.6;
+}
+
+.skeleton-block {
+  height: 14px;
+  background: #e5e7eb;
+  border-radius: 4px;
+}
+
+.skeleton-block.small {
+  width: 60px;
+}
+
+/* Empty State */
+.empty-state {
+  padding: var(--space-5);
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.empty-title {
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-primary);
+}
+
+.empty-text {
+  font-size: 14px;
+}

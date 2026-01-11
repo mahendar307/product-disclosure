@@ -1,0 +1,109 @@
+.product-list {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+}
+
+.product-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-4);
+  gap: var(--space-4);
+}
+
+.product-list__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.product-list__subtitle {
+  margin-top: var(--space-1);
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  max-width: 420px;
+  line-height: 1.5;
+}
+
+.product-list__controls {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.product-list__search,
+.product-list__select {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: white;
+  height: 36px;
+}
+
+.product-list__table {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-list__row {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 2fr 1fr 1.5fr;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.product-list__row--header {
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-2);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.product-list__row--item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.product-list__row--item:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.product-list__row:focus-visible {
+  outline: 2px solid rgba(0, 0, 0, 0.2);
+  outline-offset: -2px;
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+
+.product-name {
+  font-weight: 500;
+}
+
+.timestamp {
+  color: var(--color-text-secondary);
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:focus {
+  outline: 2px solid var(--color-border);
+  outline-offset: 2px;
+}
+
+.product-list__search:focus,
+.product-list__select:focus {
+  outline: none;
+  border-color: #9ca3af;
+}
